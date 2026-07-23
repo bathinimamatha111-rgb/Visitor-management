@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Project Heading -->
+        <h1>Visitor Management System</h1>
+
+        <!-- ================= Register Visitor ================= -->
+
+        <div class="registration-form">
+
+            <h2>Register Visitor</h2>
+
+            <form id="visitorForm">
+
+                <label for="visitorName">Visitor Name</label>
+                <input
+                    type="text"
+                    id="visitorName"
+                    placeholder="Enter Visitor Name">
+
+                <label for="mobileNumber">Mobile Number</label>
+                <input
+                    type="text"
+                    id="mobileNumber"
+                    placeholder="Enter Mobile Number">
+
+                <label for="personToMeet">Person To Meet</label>
+                <input
+                    type="text"
+                    id="personToMeet"
+                    placeholder="Enter Person To Meet">
+
+                <label for="purpose">Purpose</label>
+                <input
+                    type="text"
+                    id="purpose"
+                    placeholder="Purpose of Visit">
+
+                <button type="submit">
+                    Register Visitor
+                </button>
+
+            </form>
+
+        </div>
+
+        <hr>
+
+        <!-- ================= Search Visitor ================= -->
+
+        <div class="search-container">
+
+            <h2>Search Visitor</h2>
+
+            <input
+                type="text"
+                id="searchVisitor"
+                placeholder="Search by Name or Mobile Number">
+
+            <button id="searchButton">
+                Search
+            </button>
+
+        </div>
+
+        <hr>
+
+        <!-- ================= Visitor List ================= -->
+
+        <div class="visitor-list">
+
+            <h2>Visitors List</h2>
+
+            <table border="1" id="visitorTable">
+
+                <thead>
+<tr>
+    <th>Visitor Name</th>
+    <th>Mobile Number</th>
+    <th>Person To Meet</th>
+    <th>Purpose</th>
+    <th>Check In</th>
+    <th>Check Out</th>
+    <th>Status</th>
+    <th>Action</th>
+</tr>
+</thead>
+
+                <tbody id="visitorTableBody">
+
+                    <!-- JavaScript will insert rows here -->
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
